@@ -1,2 +1,3 @@
-# ProyectoUPN
-idk
+# ProyectoUPN - mi proyecto con git
+
+
